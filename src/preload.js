@@ -1,7 +1,7 @@
 const { contextBridge, ipcRenderer } = require("electron");
 
 contextBridge.exposeInMainWorld("myTerminal", {
-  getInitialFile: () => ipcRenderer.invoke("app:get-initial-file"),
+  getInitialFile: () => ipcRenderer.invoke("app:get-initial-file"),\n  openFile: () => ipcRenderer.invoke("app:open-file"),
   runFile: (filePath) => ipcRenderer.invoke("runner:run", filePath),
   stopRun: () => ipcRenderer.invoke("runner:stop"),
   detectTools: () => ipcRenderer.invoke("tools:detect"),
