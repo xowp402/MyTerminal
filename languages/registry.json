@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "languages": [
+    { "id": "python", "name": "Python", "extensions": [".py"], "category": "general", "support": "executable", "tool": "py -3" },
+    { "id": "javascript", "name": "JavaScript", "extensions": [".js", ".mjs", ".cjs"], "category": "web", "support": "executable", "tool": "node" },
+    { "id": "php", "name": "PHP", "extensions": [".php"], "category": "web", "support": "executable", "tool": "php" },
+    { "id": "c", "name": "C", "extensions": [".c"], "category": "general", "support": "compile-run", "tool": "gcc" },
+    { "id": "cpp", "name": "C++", "extensions": [".cpp", ".cc", ".cxx"], "category": "general", "support": "compile-run", "tool": "g++" },
+    { "id": "java", "name": "Java", "extensions": [".java"], "category": "general", "support": "compile-run", "tool": "javac + java", "notes": "کلاس بدون package" },
+    { "id": "typescript", "name": "TypeScript", "extensions": [".ts", ".tsx"], "category": "web", "support": "recognition", "tool": null },
+    { "id": "html", "name": "HTML", "extensions": [".html", ".htm"], "category": "web", "support": "recognition", "tool": null },
+    { "id": "css", "name": "CSS", "extensions": [".css"], "category": "web", "support": "recognition", "tool": null },
+    { "id": "json", "name": "JSON", "extensions": [".json"], "category": "data", "support": "display-only", "tool": null },
+    { "id": "yaml", "name": "YAML", "extensions": [".yaml", ".yml"], "category": "data", "support": "recognition", "tool": null },
+    { "id": "markdown", "name": "Markdown", "extensions": [".md", ".markdown"], "category": "docs", "support": "recognition", "tool": null }
+  ]
+}
