@@ -1,10 +1,8 @@
-name: Build Windows ZIP
-
+name: Build and test MyTerminal
 on:
   push:
     branches: [main]
   workflow_dispatch:
-
 jobs:
   build:
     runs-on: windows-latest
@@ -17,7 +15,11 @@ jobs:
           node-version: 22
       - name: Install dependencies
         run: npm install
-      - name: Package MyTerminal
+      - name: Check JavaScript syntax
+        run: npm run check
+      - name: Run automated tests
+        run: npm test
+      - name: Package Windows ZIP
         run: npm run dist
       - name: Upload Windows ZIP
         uses: actions/upload-artifact@v4
