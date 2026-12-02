@@ -94,7 +94,7 @@ $("copyBtn").addEventListener("click", async () => {
 });
 $("loadPathBtn").addEventListener("click", () => setFile($("filePathInput").value.trim()));
 $("filePathInput").addEventListener("keydown", e => { if (e.key === "Enter") setFile(e.target.value.trim()); });
-$("openBtn").addEventListener("click", () => appendOutput("system", "برای بازکردن فایل از مسیر بالا استفاده کن یا فایل را از Notepad++ ارسال کن.\n"));
+$("openBtn").addEventListener("click", async () => { const file = await window.myTerminal.openFile(); if (file) setFile(file); });
 $("toolsBtn").addEventListener("click", async () => {
   $("toolList").innerHTML = '<div class="empty-state">در حال بررسی ابزارها...</div>';
   const tools = await window.myTerminal.detectTools();
