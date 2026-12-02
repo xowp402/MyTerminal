@@ -1,52 +1,18 @@
 <!doctype html>
-<html lang="fa" dir="rtl">
-<head>
-  <meta charset="UTF-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; script-src 'self'; img-src 'self' data:">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>MyTerminal</title>
-  <link rel="stylesheet" href="styles.css">
-</head>
-<body>
-  <div class="app-shell">
-    <header class="topbar">
-      <div class="brand"><div class="brand-mark">M</div><div><strong>MyTerminal</strong><small>محیط اجرای چندزبانه</small></div></div>
-      <div class="top-actions"><span class="version">نسخه 0.1.0</span><button id="toolsBtn" class="icon-btn" title="بررسی ابزارها">⚙</button></div>
-    </header>
-    <div class="main-layout">
-      <aside class="sidebar">
-        <div class="section-heading"><span>زبان‌ها</span><span class="muted" id="languageCount">۱۲</span></div>
-        <input id="languageSearch" class="search" placeholder="جست‌وجوی زبان..." />
-        <div class="filter-row"><button class="filter active" data-filter="all">همه</button><button class="filter" data-filter="executable">قابل اجرا</button><button class="filter" data-filter="recognition">شناسایی</button></div>
-        <div id="languageList" class="language-list"></div>
-        <div class="sidebar-foot"><span class="status-dot"></span> هسته آماده است</div>
-      </aside>
-      <main class="workspace">
-        <div class="toolbar">
-          <div class="file-info"><span class="file-icon">⌘</span><div><strong id="fileName">فایلی انتخاب نشده</strong><small id="filePath">برای شروع یک فایل باز کن یا مسیر آن را وارد کن</small></div></div>
-          <div class="toolbar-actions"><button id="openBtn" class="btn secondary">باز کردن فایل</button><button id="runBtn" class="btn primary">▶ اجرا</button><button id="stopBtn" class="btn danger" disabled>■ توقف</button></div>
-        </div>
-        <section class="editor-card">
-          <div class="editor-head"><span>فایل انتخاب‌شده</span><span id="languageBadge" class="badge">بدون زبان</span></div>
-          <div class="path-row"><input id="filePathInput" class="path-input" placeholder="مسیر کامل فایل؛ مثال: F:\\Projects\\hello.py" /><button id="loadPathBtn" class="btn secondary">بارگذاری مسیر</button></div>
-          <div class="editor-placeholder"><div class="placeholder-icon">⌁</div><h2>کد خود را در ویرایشگر دلخواه بنویسید</h2><p>MyTerminal در این نسخه روی اجرای فایل و مدیریت خروجی تمرکز دارد.</p><p class="hint">پیشنهاد: فایل را در Notepad++ باز کنید و از منوی Run به MyTerminal بفرستید.</p></div>
-        </section>
-        <section class="output-card">
-          <div class="output-head"><div class="tabs"><button class="tab active">خروجی</button><button class="tab">مشکلات</button><button class="tab">اطلاعات ابزارها</button></div><div class="output-actions"><button id="clearBtn" class="text-btn">پاک‌کردن</button><button id="copyBtn" class="text-btn">کپی خروجی</button></div></div>
-          <div id="output" class="terminal" dir="ltr"><div class="welcome-line">MyTerminal Terminal · Ready</div><div class="muted-line">منتظر اجرای فایل هستیم...</div></div>
-          <div class="terminal-status"><span id="runStatus"><i class="status-dot"></i> آماده</span><span id="exitCode">بدون فرایند فعال</span></div>
-        </section>
-      </main>
-      <aside class="inspector">
-        <div class="section-heading">اطلاعات زبان</div>
-        <div id="languageDetails" class="details-card"><div class="empty-state">برای دیدن جزئیات، یک زبان را انتخاب کن.</div></div>
-        <div class="section-heading tools-heading">ابزارهای سیستم</div>
-        <div id="toolList" class="tool-list"><div class="empty-state">برای بررسی ابزارهای نصب‌شده، روی ⚙ بزن.</div></div>
-        <div class="note-card"><strong>نکته امنیتی</strong><p>فقط فایل‌هایی را اجرا کن که به منبع و محتوای آن‌ها اعتماد داری.</p></div>
-      </aside>
-    </div>
-    <footer class="statusbar"><span>MyTerminal Foundation</span><span>UTF-8 · Windows · Electron</span><span>آماده به کار</span></footer>
-  </div>
-  <script src="renderer.js"></script>
-</body>
-</html>
+<html lang="fa" dir="rtl"><head><meta charset="UTF-8"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; script-src 'self'; img-src 'self' data:"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>MyTerminal</title><link rel="stylesheet" href="styles.css"></head>
+<body><div class="app-shell">
+<header class="topbar"><div class="brand"><div class="brand-mark">M</div><div><strong>MyTerminal</strong><small>محیط اجرای چندزبانه</small></div></div><div class="top-actions"><span class="version">نسخه 0.2.0</span><button id="toolsBtn" class="icon-btn" title="بررسی ابزارها" aria-label="بررسی ابزارها">⚙</button></div></header>
+<div class="main-layout">
+<aside class="sidebar"><div class="section-heading"><span>زبان‌ها</span><span class="muted" id="languageCount">۱۲</span></div><input id="languageSearch" class="search" placeholder="جست‌وجوی زبان..."><div class="filter-row"><button class="filter active" data-filter="all">همه</button><button class="filter" data-filter="executable">قابل اجرا</button><button class="filter" data-filter="recognition">سایر</button></div><div id="languageList" class="language-list"></div><div class="sidebar-foot"><span class="status-dot"></span> هسته آماده است</div></aside>
+<main class="workspace">
+<div class="toolbar"><div class="file-info"><span class="file-icon">⌘</span><div><strong id="fileName">فایلی انتخاب نشده</strong><small id="filePath">برای شروع یک فایل باز کن یا مسیر آن را وارد کن</small></div></div><div class="toolbar-actions"><button id="openBtn" class="btn secondary">باز کردن فایل</button><button id="runBtn" class="btn primary" disabled>▶ اجرا</button><button id="stopBtn" class="btn danger" disabled>■ توقف</button></div></div>
+<section class="editor-card"><div class="editor-head"><span>فایل انتخاب‌شده</span><span id="languageBadge" class="badge">بدون زبان</span></div><div class="path-row"><input id="filePathInput" class="path-input" placeholder="مسیر کامل فایل؛ مثال: F:\Projects\hello.py"><button id="loadPathBtn" class="btn secondary">بارگذاری مسیر</button></div><div class="editor-placeholder"><div class="placeholder-icon">⌁</div><h2>کد خود را در ویرایشگر دلخواه بنویسید</h2><p>MyTerminal فایل را اجرا می‌کند و خروجی واقعی آن را نمایش می‌دهد.</p><p class="hint">برای ویرایش کد از Notepad++ استفاده کن؛ این پنل ویرایشگر کد نیست.</p></div></section>
+<section class="output-card"><div class="output-head"><div class="tabs"><button class="tab active" data-panel="outputPanel">خروجی</button><button class="tab" data-panel="problemsPanel">مشکلات</button><button class="tab" data-panel="toolsPanel">اطلاعات ابزارها</button></div><div class="output-actions"><button id="clearBtn" class="text-btn">پاک‌کردن</button><button id="copyBtn" class="text-btn">کپی خروجی</button></div></div>
+<div id="outputPanel" class="tab-panel"><div id="output" class="terminal" dir="ltr"><div class="welcome-line">MyTerminal Terminal · Ready</div><div class="muted-line">منتظر اجرای فایل هستیم...</div></div></div>
+<div id="problemsPanel" class="tab-panel" hidden><div id="problems" class="terminal" dir="ltr">هنوز خطایی ثبت نشده است.</div></div>
+<div id="toolsPanel" class="tab-panel" hidden><div id="toolList" class="tools-panel-list"><div class="empty-state">برای بررسی ابزارهای نصب‌شده، روی ⚙ بزن.</div></div></div>
+<div class="terminal-status"><span id="runStatus"><i class="status-dot"></i> آماده</span><span id="exitCode">بدون فرایند فعال</span></div></section>
+</main>
+<aside class="inspector"><div class="section-heading">اطلاعات زبان</div><div id="languageDetails" class="details-card"><div class="empty-state">برای دیدن جزئیات، یک زبان را انتخاب کن.</div></div><div class="section-heading tools-heading">راهنمای اجرا</div><div class="note-card"><strong>نحوه استفاده</strong><p>فایل را باز کن، زبان را بررسی کن و دکمه اجرا را بزن. برای توقف فرایند از دکمه توقف استفاده کن.</p></div><div class="note-card"><strong>نکته امنیتی</strong><p>فقط فایل‌هایی را اجرا کن که به منبع و محتوای آن‌ها اعتماد داری.</p></div></aside>
+</div><footer class="statusbar"><span>MyTerminal Foundation</span><span>UTF-8 · Windows · Electron</span><span id="appStatus">آماده به کار</span></footer>
+</div><script src="renderer.js"></script></body></html>
