@@ -73,3 +73,15 @@ ipcMain.handle("tools:detect", async () => {
     child.once("close", code => resolve({ name, installed: code === 0, version: output.trim().split(/\r?\n/)[0] || (code === 0 ? "Installed" : "خطا") }));
   })));
 });
+
+
+ipcMain.handle("app:open-file", async () => {
+  const result = await dialog.showOpenDialog(mainWindow, {
+    properties: ["openFile"],
+    filters: [
+      { name: "Source and data files", extensions: ["py","js","mjs","cjs","php","c","cpp","cc","cxx","java","ts","tsx","html","htm","css","json","yaml","yml","md"] },
+      { name: "All files", extensions: ["*"] }
+    ]
+  });
+  return result.canceled ? null : result.filePaths[0];
+});
