@@ -1,34 +1,9 @@
 {
-  "name": "myterminal",
-  "version": "0.1.0",
-  "description": "A modular multi-language runner for Windows",
-  "main": "src/main.js",
-  "private": true,
-  "scripts": {
-    "start": "electron .",
-    "dev": "electron .",
-    "dist": "electron-builder --win zip"
-  },
-  "devDependencies": {
-    "electron": "^39.2.7",
-    "electron-builder": "^26.0.12"
-  },
-  "build": {
-    "appId": "com.myterminal.desktop",
-    "productName": "MyTerminal",
-    "directories": {
-      "output": "release"
-    },
-    "files": [
-      "src/**/*",
-      "languages/**/*",
-      "package.json"
-    ],
-    "win": {
-      "target": [
-        "zip"
-      ]
-    },
-    "artifactName": "MyTerminal-${version}-Windows-${arch}.${ext}"
-  }
+ "name":"myterminal","version":"0.2.0","description":"A modular multi-language runner for Windows",
+ "main":"src/main.js","private":true,
+ "scripts":{"start":"electron .","dev":"electron .","test":"node --test","check":"node --check src/main.js && node --check src/preload.js && node --check src/runner.js && node --check src/renderer.js","dist":"electron-builder --win zip"},
+ "devDependencies":{"electron":"^39.2.7","electron-builder":"^26.0.12"},
+ "build":{"appId":"com.myterminal.desktop","productName":"MyTerminal","directories":{"output":"release"},
+ "files":["src/**/*","languages/**/*","package.json"],"win":{"target":["zip"]},
+ "artifactName":"MyTerminal-0.2.0-Windows-${arch}.${ext}"}
 }
