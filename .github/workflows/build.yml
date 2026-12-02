@@ -1,14 +1,9 @@
 name: Build Windows ZIP
 
 on:
-  workflow_dispatch:
   push:
     branches: [main]
-    paths:
-      - "src/**"
-      - "languages/**"
-      - "package.json"
-      - ".github/workflows/build.yml"
+  workflow_dispatch:
 
 jobs:
   build:
