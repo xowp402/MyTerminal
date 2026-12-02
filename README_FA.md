@@ -68,6 +68,14 @@ cmd /c start "" "C:\\MyTerminal\\start.bat" "$(FULL_CURRENT_PATH)"
 - اجرای کد ناشناس می‌تواند به فایل‌ها و سیستم شما آسیب بزند؛ فقط کدهای مورد اعتماد را اجرا کنید.
 - این نسخه هنوز Debugger، مدیریت بسته‌ها، Remote Runner و پشتیبانی کامل Frameworkها را ندارد.
 
+## دریافت ZIP آماده
+پس از اجرای موفق Workflow در GitHub:
+1. وارد زبانه **Actions** مخزن شو.
+2. آخرین اجرای **Build Windows ZIP** را باز کن.
+3. از بخش **Artifacts** فایل `MyTerminal-Windows` را دریافت کن.
+
+برای اجرای دستی ساخت نیز از Actions، گزینه **Build Windows ZIP** و سپس **Run workflow** را انتخاب کن.
+
 ## ساختار
 - `src/main.js`: پنجره و مدیریت فرایندها
 - `src/preload.js`: API امن بین رابط و هسته
